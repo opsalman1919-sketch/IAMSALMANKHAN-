@@ -1136,7 +1136,7 @@ window.openCompare=openCompare;
 (function(){
  const destination=document.getElementById('planningStepsContent');
  if(!destination)return;
- const sections=[['page-room-planner','STEP 01 · ROOM PLAN','planning-step-plan'],['page-calculator','STEP 02 · PROJECT ESTIMATE','planning-step-estimate'],['page-site-visit','STEP 03 · SITE VISIT','planning-step-visit']];
+ const sections=[['page-site-visit','STEP 01 · SITE VISIT','planning-step-visit'],['page-room-planner','STEP 02 · ROOM PLAN','planning-step-plan'],['page-calculator','STEP 03 · PROJECT ESTIMATE','planning-step-estimate']];
  sections.forEach(([pageId,label,stepId])=>{
    const page=document.getElementById(pageId);
    const section=page&&page.querySelector(':scope > .section');
