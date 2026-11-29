@@ -600,6 +600,17 @@ button:active,.gold:active,.outline:active{transform:translateY(1px)}
 #page-paint-service .sectionHead h2{letter-spacing:-.03em}
 @media(max-width:640px){.paintServiceGrid{grid-template-columns:1fr}.paintServiceCard p{min-height:0}.paintProcessPanel .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
+<style id="khans-fullscreen-auth-final">
+/* Full-screen interior photo with the Google sign-in card centered over it */
+html,body{min-height:100%;margin:0}
+#authGate{position:fixed!important;inset:0!important;width:100vw!important;height:100vh!important;height:100dvh!important;min-height:100vh!important;min-height:100dvh!important;box-sizing:border-box!important;display:flex!important;align-items:center!important;justify-content:center!important;padding:20px!important;overflow:auto!important;background:#080808 url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=2400&q=92') center center/cover no-repeat!important}
+#authGate::before{content:""!important;position:fixed!important;inset:0!important;background:linear-gradient(135deg,rgba(0,0,0,.60),rgba(0,0,0,.32) 48%,rgba(0,0,0,.68))!important;pointer-events:none!important}
+#authGate .authGateCard{position:relative!important;z-index:2!important;flex:none!important;width:min(440px,calc(100vw - 32px))!important;max-width:440px!important;min-height:0!important;height:auto!important;margin:auto!important;padding:0!important;display:block!important;overflow:hidden!important;text-align:center!important;border:1px solid rgba(211,174,99,.85)!important;border-radius:24px!important;background:rgba(15,15,15,.94)!important;box-shadow:0 28px 90px rgba(0,0,0,.65)!important;backdrop-filter:blur(16px)!important;-webkit-backdrop-filter:blur(16px)!important}
+#authGate .authGatePhoto{display:none!important}
+#authGate .authGateForm{width:100%!important;box-sizing:border-box!important;display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;padding:42px 34px!important;background:transparent!important;text-align:center!important}
+#authGate .authGateForm .authGoogleBtn{width:100%!important;max-width:100%!important}
+@media(max-width:600px){#authGate{padding:14px!important;background-position:center center!important}#authGate .authGateCard{width:min(420px,calc(100vw - 28px))!important;border-radius:20px!important}#authGate .authGateForm{padding:32px 23px!important}}
+</style>
 </head>
 <body>
 <div id="toast" class="hidden" style="position:fixed;top:85px;left:50%;transform:translateX(-50%);z-index:300;background:#171717;color:#fff;padding:11px 16px;border-radius:11px;box-shadow:0 15px 40px #0004;font-size:13px"></div>
