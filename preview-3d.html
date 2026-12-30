@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>KHANS 3D Preview</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>body{background:#000;color:#d4af37;font-family:sans-serif;text-align:center;padding:40px}</style>
+</head><body>Loading 3D preview...
+<script>
+fetch('index.html',{cache:'no-store'}).then(function(r){return r.text();}).then(function(html){
+  html=html.replace('</head>','<base href="index.html"><link rel="stylesheet" href="khans-3d.css"></head>');
+  html=html.replace('</body>','<script src="khans-3d.js"><\/script></body>');
+  document.open();document.write(html);document.close();
+}).catch(function(){document.body.innerHTML='Preview failed to load. Please open the normal site.';});
+</script></body></html>
