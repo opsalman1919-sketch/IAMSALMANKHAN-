@@ -1,0 +1,24 @@
+/* KHANS 3D look - affects only #page-home, additive and safe */
+#page-home{perspective:1200px}
+#page-home .k3d-card{
+  transform-style:preserve-3d;
+  transition:transform .35s ease, box-shadow .35s ease;
+  box-shadow:0 10px 24px rgba(0,0,0,.35),0 2px 6px rgba(212,175,55,.12);
+  will-change:transform;
+}
+#page-home .k3d-card:hover{
+  box-shadow:0 22px 48px rgba(0,0,0,.5),0 0 22px rgba(212,175,55,.28);
+}
+#page-home .k3d-hero{position:relative;overflow:hidden}
+#page-home .k3d-hero::after{
+  content:"";position:absolute;left:0;right:0;bottom:0;height:40%;
+  background:linear-gradient(to top,rgba(0,0,0,.45),transparent);
+  pointer-events:none;
+}
+#page-home .k3d-layer{will-change:transform;transition:transform .12s linear}
+#page-home .k3d-reveal{opacity:0;transform:translateY(28px) scale(.97);
+  transition:opacity .6s ease,transform .6s ease}
+#page-home .k3d-reveal.k3d-in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  #page-home .k3d-card,#page-home .k3d-layer,#page-home .k3d-reveal{transition:none;transform:none;opacity:1}
+}
